@@ -1,7 +1,7 @@
 % empty for now
 
-:- begin_tests(item_database). % test technique being used: Equivalence Partitioning
-:- use_module('../src/item_database').
+:- begin_tests(itemDatabase). % test technique being used: Equivalence Partitioning
+:- use_module('../src/itemDatabase').
 
 test(equipment, [ forall(member(Goal, [
     itemID(leather_cap),
@@ -44,4 +44,4 @@ test(null, [fail, forall(member(Goal, [
         call(Goal).
 
 
-:- end_tests(item_database).
+:- end_tests(itemDatabase).

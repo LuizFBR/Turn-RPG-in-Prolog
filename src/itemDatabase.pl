@@ -1,4 +1,4 @@
-:- module(item_database,[
+:- module(itemDatabase,[
     itemID/1,
     itemID_name/2,
     itemID_type/2,
