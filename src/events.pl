@@ -1,6 +1,9 @@
 :- module(events, [eventRule/1]).
 
+:- multifile eventRule/1.
+
 term_expansion((H :- B), eventRule((H :- B))).
+
 
 % add your events here.
 

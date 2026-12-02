@@ -13,3 +13,5 @@ Still don't know how to test all modules at once.
 
 
 # TO-DO
+
+- Add exceptions checker to negative event TTLs.
