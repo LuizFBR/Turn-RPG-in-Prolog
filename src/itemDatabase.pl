@@ -76,7 +76,7 @@ user:term_expansion(store_item(ItemL), ExpandedClauses) :-
     ].
 
 % Macro expansion: Convert store_item/1 into multiple facts at compile time
-user:term_expansion(store_item(ItemL), ExpandedClauses) :-
+term_expansion(store_item(ItemL), ExpandedClauses) :-
     member(type(T),ItemL),
     T = usable,
     member(subtype(ST),ItemL),
